@@ -1,0 +1,19 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:linear-gradient(135deg,#ff69b4,#ffb6c1);min-height:100vh;overflow:hidden;color:white}
+.page{display:none;min-height:100vh;justify-content:center;align-items:center;flex-direction:column;text-align:center;padding:20px}
+.page.active{display:flex}
+button{padding:12px 20px;border:none;border-radius:30px;cursor:pointer;margin:10px}
+.show{opacity:1!important}
+#lieMessage,#ayyoooo{opacity:0;transition:.5s;margin-top:20px;font-size:1.3rem}
+#shinchan{width:250px;max-width:90%;cursor:pointer}
+.birthday-card{background:white;color:#ff1493;padding:40px;border-radius:25px;transform:scale(.5);opacity:0;transition:1s}
+.birthday-card.open{transform:scale(1);opacity:1}
+
+.heart{position:fixed;z-index:9999;pointer-events:none;animation:floatUp 5s linear forwards}
+@keyframes floatUp{from{transform:translateY(0);opacity:1}to{transform:translateY(-120vh);opacity:0}}
+
+.confetti{width:10px;height:10px;position:fixed;z-index:9999;animation:fall 5s linear forwards}
+@keyframes fall{from{transform:translateY(0) rotate(0deg)}to{transform:translateY(120vh) rotate(720deg)}}
+
+.shake{animation:shake .6s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-10px)}50%{transform:translateX(10px)}75%{transform:translateX(-10px)}}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shinchan Birthday Surprise ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="page1" class="page active">
+<h1>Hii Cutie ❤️</h1>
+<p>Are you the cutest person in the world? 😳</p>
+<div class="btn-group">
+<button onclick="showPage('page2')">✅ Haan hu 😌</button>
+<button id="noBtn">❌ Nahi hu mai 😤</button>
+</div>
+<div id="lieMessage"></div>
+</section>
+
+<section id="page2" class="page">
+<h2>Tap Shinchan 😆</h2>
+<img id="shinchan" src="assets/images/shinchan.png" alt="Shinchan">
+<div id="ayyoooo"></div>
+<button onclick="showPage('page3')">Next Surprise 🎁</button>
+</section>
+
+<section id="page3" class="page">
+<div id="birthdayCard" class="birthday-card">
+<h1>🎂 Happy Birthday 🎂</h1>
+<p>Wishing you lots of happiness, laughter and love ❤️✨</p>
+<button id="buriBtn">🎵 Buri Buri Surprise</button>
+</div>
+</section>
+
+<audio id="funnyAudio" src="assets/audio/funny.mp3"></audio>
+<audio id="birthdayMusic" src="assets/audio/cute_happy_birthday.mp3"></audio>
+<audio id="buriAudio" src="assets/audio/buriburizaemon.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
